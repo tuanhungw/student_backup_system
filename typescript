@@ -47,4 +47,30 @@ cp: cannot stat 'xuống/Pictures/*.png': No such file or directory
 [?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mgit push[27mgit push
 [?2004lEverything up-to-date
 [?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mnano scripts/auto_backup.sh[27mnano scripts/auto_backup.sh
-[?2004l[?2004h[?1049h[22;0;0t[1;30r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[28;54H(B[0;7m[ Reading... ](B[m[28;52H(B[0;7m[ Read 67 lines ](B[m[H(B[0;7m  GNU nano 6.2                                     scripts/auto_backup.sh                                               [1;119H(B[m[29d(B[0;7m^G(B[m Help[29;16H(B[0;7m^O(B[m Write Out   (B[0;7m^W(B[m Where Is    (B[0;7m^K(B[m Cut[29;61H(B[0;7m^T(B[m Execute     (B[0;7m^C(B[m Location    (B[0;7mM-U(B[m Undo[106G(B[0;7mM-A(B[m Set Mark[30d(B[0;7m^X(B[m Exit[30;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify     (B[0;7m^/(B[m Go To Line  (B[0;7mM-E(B[m Redo[106G(B[0;7mM-6(B[m Copy[2d[36m#!/bin/bash[4d[39m(
+[?2004l[?2004h[?1049h[22;0;0t[1;30r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[28;54H(B[0;7m[ Reading... ](B[m[28;52H(B[0;7m[ Read 67 lines ](B[m[H(B[0;7m  GNU nano 6.2                                     scripts/auto_backup.sh                                               [1;119H(B[m[29d(B[0;7m^G(B[m Help[29;16H(B[0;7m^O(B[m Write Out   (B[0;7m^W(B[m Where Is    (B[0;7m^K(B[m Cut[29;61H(B[0;7m^T(B[m Execute     (B[0;7m^C(B[m Location    (B[0;7mM-U(B[m Undo[106G(B[0;7mM-A(B[m Set Mark[30d(B[0;7m^X(B[m Exit[30;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify     (B[0;7m^/(B[m Go To Line  (B[0;7mM-E(B[m Redo[106G(B[0;7mM-6(B[m Copy[2d[36m#!/bin/bash[4d[39m(B[mBASE_DIR[32m=$([39m(B[mdirname [32m$([39m(B[mdirname [32m$([39m(B[mrealpath (B[0;1m[31m$0(B[0m[32m)))[5d[39m(B[mDATA_DIR[32m=(B[0;1m[33m"$BASE_DIR/data"[6d[39m(B[mBACKUP_DIR[32m=(B[0;1m[33m"$BASE_DIR/backups"[7d[39m(B[mLOG_DIR[32m=(B[0;1m[33m"$BASE_DIR/logs"[8d[39m(B[mLOG_FILE[32m=(B[0;1m[33m"$LOG_DIR/backup.log"[10d(B[0m[36m# Tạo thư mục nếu chưa tồn tại[11d(B[0;1m[34mmkdir[35m -p[39m(B[m (B[0;1m[33m"$BACKUP_DIR"[12d[34mmkdir[35m -p[39m(B[m (B[0;1m[33m"$LOG_DIR"[14d(B[0m[36m# Kiểm tra Internet[15d(B[0;1m[32mcheck_internet(B[0m[32m()[39m(B[m [32m{[16;5H[39m(B[mping(B[0;1m[35m -c[39m(B[m 1 google.com [32m>[39m(B[m /dev/null 2[32m>&[39m(B[m1[17;5H[32mif[39m(B[m [32m[[39m(B[m (B[0;1m[31m$?[39m(B[m [32m-eq[39m(B[m 0 [32m];[39m(B[m [32mthen[18;9H(B[0;1m[34mecho[35m -e[39m(B[m (B[0;1m[33m"\e[32mInternet OK\e[0m"[19;5H(B[0m[32melse[20d(B[0;1m[34mecho[35m -e[39m(B[m (B[0;1m[33m"\e[31mNo Internet\e[0m"[21;5H(B[0m[32mfi[22d}[24d[36m# Backup dữ liệu[25d(B[0;1m[32mbackup_data(B[0m[32m()[39m(B[m [32m{[26;5H[39m(B[mTIMESTAMP[32m=$([39m(B[mdate +(B[0;1m[33m"%Y%m%d_%H%M%S"(B[0m[32m)[27;5H[39m(B[mBACKUP_FILE[32m=(B[0;1m[33m"$BACKUP_DIR/data_backup_$TIMESTAMP.tar.gz"[2d[39m(B[m[?12l[?25h[?25l[29;16H[15X[29;31H(B[0;7mM-D(B[m DOS Format       [29;61H(B[0;7mM-A(B[m Append[16X[29;93H(B[0;7mB(B[m Backup File[K[30;2H(B[0;7mC(B[m Cancel[16G[15X[30;31H(B[0;7mM-M(B[m Mac Format         [61G(B[0;7mM-P(B[m Prepend[19X[30;91H(B[0;7m^T(B[m Browse[K[28d(B[0;7mFile Name to Write: scripts/auto_backup.sh                                                                              [28;43H(B[m[?12l[?25h[?25l[28;53H[1K (B[0;7m[ Writing... ](B[m[K[1;119H[28;52H(B[0;7m[ Wrote 67 lines ](B[m[29;16H(B[0;7m^O(B[m Write Out   (B[0;7m^W(B[m Where Is    (B[0;7m^K(B[m Cut[29;61H(B[0;7m^T(B[m Execute     (B[0;7m^C(B[m Location[93G(B[0;7mU(B[m Undo       (B[0;7mM-A(B[m Set Mark[30;2H(B[0;7mX(B[m Exit  [16G(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify     (B[0;7m^/(B[m Go To Line  (B[0;7mM-E(B[m Redo [106G(B[0;7mM-6(B[m Copy[?12l[?25h[2d[?25l[28d[J[30d[?12l[?25h[30;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7m./scripts/auto_backup.sh[27m./scripts/auto_backup.sh
+[?2004l
+[34m===== MENU BACKUP =====[0m
+1. Backup dữ liệu
+2. Xem danh sách backup
+3. Xem log
+4. Kiểm tra Internet
+5. Thoát
+Chọn: 5
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mchmod +x scripts/auto_backup.sh[27mchmod +x scripts/auto_backup.sh
+[?2004l[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mgit add .[27m
+[7mgit commit -m "Add scripts"[27m
+[7mgit push[27m[A[A]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# git add .
+git commit -m "Add scripts"
+git push
+[?2004l[main 7d4f249] Add scripts
+ 1 file changed, 50 insertions(+)
+ create mode 100644 typescript
+Enumerating objects: 4, done.
+Counting objects:  25% (1/4)Counting objects:  50% (2/4)Counting objects:  75% (3/4)Counting objects: 100% (4/4)Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects:  33% (1/3)Compressing objects:  66% (2/3)Compressing objects: 100% (3/3)Compressing objects: 100% (3/3), done.
+Writing objects:  33% (1/3)Writing objects:  66% (2/3)Writing objects: 100% (3/3)Writing objects: 100% (3/3), 1.68 KiB | 1.68 MiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To github.com:tuanhungw/student_backup_system.git
+   e3d7aff..7d4f249  main -> main
+[?2004h]0;ro
