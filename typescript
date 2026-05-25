@@ -1,0 +1,50 @@
+Script started on 2026-05-25 10:51:40+07:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7m./scripts/auto_backup.sh[27m./scripts/auto_backup.sh
+[?2004l
+[34m===== MENU BACKUP =====[0m
+1. Backup dữ liệu
+2. Xem danh sách backup
+3. Xem log
+4. Kiểm tra Internet
+5. Thoát
+Chọn: 5
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mcrontab -l[27mcrontab -l
+[?2004l# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+*/5 * * * * /bin/bash /full/path/student_backup_system/scripts/auto_backup.sh
+
+
+
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mcd ~/student_backup_system[27mcd ~/student_backup_system
+[?2004l[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mmkdir screenshots[27mmkdir screenshots
+[?2004lmkdir: cannot create directory ‘screenshots’: File exists
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mcp ~/Downloads/Pictures/*.png screenshots/[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccp ~/Downloads/Pictures/*.png screenshots/
+[?2004lcp: cannot stat '/root/Downloads/Pictures/*.png': No such file or directory
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mcp ~/Downloads/Pictures/*.png screenshots/[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccp ~/Downloads/Pictures/*.png screenshots/[C[1P[1P[1P[1P[1P[1P[1P[1P[1P[7@tãiuong[1@=[1P[1P[1P[1P[1P[1P[1P[1P[3@Tải[1@ [5@xuống[C[1@/[1P
+[?2004lcp: cannot stat '/root/Tải': No such file or directory
+cp: cannot stat 'xuống/Pictures/*.png': No such file or directory
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mgit push[27mgit push
+[?2004lEverything up-to-date
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mnano scripts/auto_backup.sh[27mnano scripts/auto_backup.sh
+[?2004l[?2004h[?1049h[22;0;0t[1;30r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[28;54H(B[0;7m[ Reading... ](B[m[28;52H(B[0;7m[ Read 67 lines ](B[m[H(B[0;7m  GNU nano 6.2                                     scripts/auto_backup.sh                                               [1;119H(B[m[29d(B[0;7m^G(B[m Help[29;16H(B[0;7m^O(B[m Write Out   (B[0;7m^W(B[m Where Is    (B[0;7m^K(B[m Cut[29;61H(B[0;7m^T(B[m Execute     (B[0;7m^C(B[m Location    (B[0;7mM-U(B[m Undo[106G(B[0;7mM-A(B[m Set Mark[30d(B[0;7m^X(B[m Exit[30;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify     (B[0;7m^/(B[m Go To Line  (B[0;7mM-E(B[m Redo[106G(B[0;7mM-6(B[m Copy[2d[36m#!/bin/bash[4d[39m(
