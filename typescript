@@ -73,4 +73,84 @@ Writing objects:  33% (1/3)Writing objects:  66% (2/3)Writing objects: 100% (3
 Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
 To github.com:tuanhungw/student_backup_system.git
    e3d7aff..7d4f249  main -> main
-[?2004h]0;ro
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mgit status[27mgit status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   typescript[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mbackup_dir="./backup"[27mbackup_dir="./backup"
+[?2004l[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mgit status[27mgit status
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   typescript[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mgit add typescript[27m
+[7mgit commit -m "Update typescript"[27m
+[7mgit push[27m[A[A]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# git add typescript
+git commit -m "Update typescript"
+git push
+[?2004l[main c18e680] Update typescript
+ 1 file changed, 27 insertions(+), 1 deletion(-)
+Enumerating objects: 5, done.
+Counting objects:  20% (1/5)Counting objects:  40% (2/5)Counting objects:  60% (3/5)Counting objects:  80% (4/5)Counting objects: 100% (5/5)Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects:  33% (1/3)Compressing objects:  66% (2/3)Compressing objects: 100% (3/3)Compressing objects: 100% (3/3), done.
+Writing objects:  33% (1/3)Writing objects:  66% (2/3)Writing objects: 100% (3/3)Writing objects: 100% (3/3), 2.65 KiB | 2.65 MiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas:   0% (0/1)[Kremote: Resolving deltas: 100% (1/1)[Kremote: Resolving deltas: 100% (1/1), completed with 1 local object.[K
+To github.com:tuanhungw/student_backup_system.git
+   7d4f249..c18e680  main -> main
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mgit add .[27m
+[7mgit commit -m "Add backup file"[27m
+[7mgit push[27m[A[A]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# git add .
+git commit -m "Add backup file"
+git push
+[?2004lOn branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+Everything up-to-date
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mls[27mls
+[?2004l[0m[01;34mbackups[0m  [01;34mdata[0m  [01;34mlogs[0m  [01;34mscreenshots[0m  [01;34mscripts[0m  typescript
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mls backups[27mls backups
+[?2004l[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7mcat .gitignore[27mcat .gitignore
+[?2004lcat: .gitignore: No such file or directory
+[?2004h]0;root@Holow: ~/student_backup_systemroot@Holow:~/student_backup_system# [7m./scripts/auto_backup.sh[27m./scripts/auto_backup.sh
+[?2004l
+[34m===== MENU BACKUP =====[0m
+1. Backup dữ liệu
+2. Xem danh sách backup
+3. Xem log
+4. Kiểm tra Internet
+5. Thoát
+Chọn: 1
+[32mBackup thành công![0m
+
+[34m===== MENU BACKUP =====[0m
+1. Backup dữ liệu
+2. Xem danh sách backup
+3. Xem log
+4. Kiểm tra Internet
+5. Thoát
+Chọn: 2
+total 4.0K
+-rw-r--r-- 1 root root 201 May 25 11:16 data_backup_20260525_111634.tar.gz
+
+[34m===== MENU BACKUP =====[0m
+1. Backup dữ liệu
+2. Xem danh sách backup
+3. Xem log
+4. Kiểm tra Internet
+5. Thoát
+Chọn: 3
+[Mon May 25 11:16:34 AM +07 2026] Backup cre
